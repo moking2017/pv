@@ -41,20 +41,6 @@ http://192.168.2.139:8090/stream?uri=nfl/2026-12-06/hou-pit
 http://192.168.2.139:8090/stream?uri=nfl/2026-12-07/dal-sea
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg" group-title="Australian Football",Fox Footy
 http://192.168.2.139:8090/stream?uri=247-fox-footy
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/295941b8e75797d3a6ebf5364c778768-thumbnail.jpg" group-title="Basketball",Rider Broncs at UConn Huskies
-http://192.168.2.139:8090/stream?uri=cbb/2026-11-30/rid-conn
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/fec285d386436a7e639e3f63842e4b27-thumbnail.jpg" group-title="Basketball",Washington Wizards vs. Charlotte Hornets
-http://192.168.2.139:8090/stream?uri=nba/2026-11-30/wsh-cha
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/17b1a9baddba721a33aa3551c71ce537-thumbnail.jpg" group-title="Basketball",Denver Nuggets vs. Detroit Pistons
-http://192.168.2.139:8090/stream?uri=nba/2026-11-30/den-det
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/e18c581f30c20dc7df6d0cb5dd75674d-thumbnail.jpg" group-title="Basketball",Oklahoma City Thunder vs. Brooklyn Nets
-http://192.168.2.139:8090/stream?uri=nba/2026-11-30/okc-bkn
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/564f3db2e3bc0cfd40a845968843639f-thumbnail.jpg" group-title="Basketball",Los Angeles Lakers vs. Houston Rockets
-http://192.168.2.139:8090/stream?uri=nba/2026-11-30/lal-hou
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/eea4069ae916603662051d5e72d248b7-thumbnail.jpg" group-title="Basketball",Boston Celtics vs. Dallas Mavericks
-http://192.168.2.139:8090/stream?uri=nba/2026-11-30/bos-dal
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/bd7cb54fc408c4debcb249f4fce8b40f-thumbnail.jpg" group-title="Basketball",San Antonio Spurs vs. Milwaukee Bucks
-http://192.168.2.139:8090/stream?uri=nba/2026-11-30/sa-mil
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/7012e5183ce01eab9f36175b94907574-thumbnail.jpg" group-title="Basketball",New Orleans Pelicans vs. Sacramento Kings
 http://192.168.2.139:8090/stream?uri=nba/2026-11-30/no-sac
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/9326518e2c6b043da47d69d977e0148b-thumbnail.jpg" group-title="Basketball",Columbia Lions at St. John's Red Storm
@@ -95,12 +81,6 @@ http://192.168.2.139:8090/stream?uri=nba/2026-12-01/min-por
 http://192.168.2.139:8090/stream?uri=247-willow
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5dfe2fc8e56d59add47afb0f6e996e55-thumbnail.jpg" group-title="Cricket",Fox Cricket
 http://192.168.2.139:8090/stream?uri=247-fox-cricket
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/d82e4fbb8144264f2e594561c160ab5a-thumbnail.jpg" group-title="Football",Lecce vs. Atalanta
-http://192.168.2.139:8090/stream?uri=seriea/2026-11-30/lec-ata
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/735b4ac3c0ad525e27ad794bdbf4a090-thumbnail.jpg" group-title="Football",Cagliari vs. AC Milan
-http://192.168.2.139:8090/stream?uri=seriea/2026-11-30/cag-mil
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/a22f135898bdb59ff43fd1966f745ba1-thumbnail.jpg" group-title="Football",Espanyol vs. Getafe
-http://192.168.2.139:8090/stream?uri=laliga/2026-11-30/esp-get
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/0aeacbf2c72e7bdbef40699d2baffac1-thumbnail.jpg" group-title="Football",Coventry City vs. Ipswich Town
 http://192.168.2.139:8090/stream?uri=pl/2026-12-01/cov-ips
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/1a290c2123db8e54f18bfd0579fee777-thumbnail.jpg" group-title="Football",Real Sociedad vs. Real Madrid
@@ -249,16 +229,6 @@ http://192.168.2.139:8090/stream?uri=seriea/2026-12-07/fio-cag
 http://192.168.2.139:8090/stream?uri=laliga/2026-12-07/sev-mcf
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg" group-title="Ice Hockey",NHL Network
 http://192.168.2.139:8090/stream?uri=nhl-network-29780
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/0c5ee16141d4191481c0be4d09f9f011-thumbnail.jpg" group-title="Ice Hockey",Ottawa Senators vs. Nashville Predators
-http://192.168.2.139:8090/stream?uri=nhl/2026-11-30/ott-nsh
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/40e2ec2a8323dc09937350322ae0a0f7-thumbnail.jpg" group-title="Ice Hockey",Carolina Hurricanes vs. New York Rangers
-http://192.168.2.139:8090/stream?uri=nhl/2026-11-30/car-nyr
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/651f94c3870052c609f5f4151f87c1ee-thumbnail.jpg" group-title="Ice Hockey",Columbus Blue Jackets vs. Pittsburgh Penguins
-http://192.168.2.139:8090/stream?uri=nhl/2026-11-30/cbj-pit
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/d14d959aa88867773d456b34716b7528-thumbnail.jpg" group-title="Ice Hockey",Philadelphia Flyers vs. Toronto Maple Leafs
-http://192.168.2.139:8090/stream?uri=nhl/2026-11-30/phi-tor
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/2ebe21556a991ec93938080000f4fa69-thumbnail.jpg" group-title="Ice Hockey",Chicago Blackhawks vs. Winnipeg Jets
-http://192.168.2.139:8090/stream?uri=nhl/2026-11-30/chi-wpg
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/8e1636c51c19a10a3a39d0b9a775bee1-thumbnail.jpg" group-title="Ice Hockey",Montreal Canadiens vs. Utah Mammoth
 http://192.168.2.139:8090/stream?uri=nhl/2026-11-30/mtl-uta
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b34215465588fabefc5ed64051b4f8fc-thumbnail.jpg" group-title="Miscellaneous",Kill Tony LIVE New Year's Eve 2026
