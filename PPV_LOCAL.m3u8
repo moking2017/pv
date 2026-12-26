@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg" group-title="American Football",NFL Network
 http://192.168.2.139:8090/stream?uri=nfl-network
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/52855220e664739559ff86b38c86a8ba-thumbnail.jpg" group-title="American Football",Los Angeles Rams at Seattle Seahawks
-http://192.168.2.139:8090/stream?uri=nfl/2026-12-25/lar-sea
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/0babe233c8536c70803062833677435e-thumbnail.jpg" group-title="American Football",Cincinnati Bengals at Indianapolis Colts
 http://192.168.2.139:8090/stream?uri=nfl/2026-12-26/cin-ind
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/c138df6b2f82e5dd9286a1e260398422-thumbnail.jpg" group-title="American Football",Washington Commanders at Minnesota Vikings
@@ -37,10 +35,6 @@ http://192.168.2.139:8090/stream?uri=cfb/2026-12-30/lou-aub
 http://192.168.2.139:8090/stream?uri=cfb/2026-12-30/psu-uk
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg" group-title="Australian Football",Fox Footy
 http://192.168.2.139:8090/stream?uri=247-fox-footy
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/56a3600b6ad7b8a0a77dc000beea72ad-thumbnail.jpg" group-title="Basketball",Oklahoma City Thunder vs. Minnesota Timberwolves
-http://192.168.2.139:8090/stream?uri=nba/2026-12-25/okc-min
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b76f52a95342bf4ddcc2b32a1e3246f2-thumbnail.jpg" group-title="Basketball",Denver Nuggets vs. Golden State Warriors
-http://192.168.2.139:8090/stream?uri=nba/2026-12-25/den-gs
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/c3ea6ecc3d8439decdce6befa78b5c47-thumbnail.jpg" group-title="Basketball",Tasmania JackJumpers vs. South East Melbourne Phoenix
 http://192.168.2.139:8090/stream?uri=nbl/2026-12-26/tas-pnx
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/fc4c2b4b1cf236662a51191b2efa5f3e-thumbnail.jpg" group-title="Basketball",Portland Trail Blazers vs. Washington Wizards
@@ -61,6 +55,32 @@ http://192.168.2.139:8090/stream?uri=nba/2026-12-26/phx-dal
 http://192.168.2.139:8090/stream?uri=nba/2026-12-26/mem-lac
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/312f81f1b5c0dd8b757da99e5ac3ff8e-thumbnail.jpg" group-title="Basketball",Illawarra Hawks vs. New Zealand Breakers
 http://192.168.2.139:8090/stream?uri=nbl/2026-12-27/hwk-nzl
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ebab19adf4327001094f1478a417b475-thumbnail.jpg" group-title="Basketball",Brisbane Bullets vs. Cairns Taipans
+http://192.168.2.139:8090/stream?uri=nbl/2026-12-27/bri-cns
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/7640679185fa59ca0f2d2713ffde7853-thumbnail.jpg" group-title="Basketball",Oklahoma City Thunder vs. Houston Rockets
+http://192.168.2.139:8090/stream?uri=nba/2026-12-27/okc-hou
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/7e7adb9d47b78097af1fcaa4bf2bad98-thumbnail.jpg" group-title="Basketball",Washington Wizards vs. Cleveland Cavaliers
+http://192.168.2.139:8090/stream?uri=nba/2026-12-27/wsh-cle
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5963276f96287641b0a9e2e65697e17f-thumbnail.jpg" group-title="Basketball",Charlotte Hornets vs. Miami Heat
+http://192.168.2.139:8090/stream?uri=nba/2026-12-27/cha-mia
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/c171b492bb6cbc3277867ea9fe15d3a9-thumbnail.jpg" group-title="Basketball",Brooklyn Nets vs. New York Knicks
+http://192.168.2.139:8090/stream?uri=nba/2026-12-27/bkn-ny
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5dd8dde250fc2624888e63ed6e3b3967-thumbnail.jpg" group-title="Basketball",Milwaukee Bucks vs. Orlando Magic
+http://192.168.2.139:8090/stream?uri=nba/2026-12-27/mil-orl
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/814858e3f40f81b875f862331fc8a4ff-thumbnail.jpg" group-title="Basketball",Utah Jazz vs. Sacramento Kings
+http://192.168.2.139:8090/stream?uri=nba/2026-12-27/utah-sac
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/6a792955fc1fb966614c9d2e76483a83-thumbnail.jpg" group-title="Basketball",Portland Trail Blazers vs. Detroit Pistons
+http://192.168.2.139:8090/stream?uri=nba/2026-12-27/por-det
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/a80dac850716b2a8e8cc50d8a2e11db3-thumbnail.jpg" group-title="Basketball",Atlanta Hawks vs. San Antonio Spurs
+http://192.168.2.139:8090/stream?uri=nba/2026-12-27/atl-sa
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/434564daf1051534f22d4ef7cdd34aed-thumbnail.jpg" group-title="Basketball",Indiana Pacers vs. Denver Nuggets
+http://192.168.2.139:8090/stream?uri=nba/2026-12-27/ind-den
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/8c86109955f7c5dbd82f2578ea2fff05-thumbnail.jpg" group-title="Basketball",Minnesota Timberwolves vs. Golden State Warriors
+http://192.168.2.139:8090/stream?uri=nba/2026-12-27/min-gs
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/921eede82ca86d69efe2c889736f6315-thumbnail.jpg" group-title="Basketball",Philadelphia 76ers vs. LA Clippers
+http://192.168.2.139:8090/stream?uri=nba/2026-12-27/phi-lac
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/958b537fcd11636c07133aa1bed99950-thumbnail.jpg" group-title="Basketball",Memphis Grizzlies vs. Los Angeles Lakers
+http://192.168.2.139:8090/stream?uri=nba/2026-12-27/mem-lal
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/2e3cba2a94ae6af4b958675e73fe91e9-thumbnail.jpg" group-title="Cricket",Willow
 http://192.168.2.139:8090/stream?uri=247-willow
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5dfe2fc8e56d59add47afb0f6e996e55-thumbnail.jpg" group-title="Cricket",Fox Cricket
@@ -103,14 +123,34 @@ http://192.168.2.139:8090/stream?uri=pl/2026-12-27/mun-nfo
 http://192.168.2.139:8090/stream?uri=pl/2026-12-27/cry-ars
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg" group-title="Ice Hockey",NHL Network
 http://192.168.2.139:8090/stream?uri=nhl-network-29780
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/645ee456ed6ec65dcadd792b6662579c-thumbnail.jpg" group-title="Ice Hockey",Tampa Bay Lightning vs. Florida Panthers
+http://192.168.2.139:8090/stream?uri=nhl/2026-12-26/tb-fla
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/e76f78b85351ae377cef281c5b761abd-thumbnail.jpg" group-title="Ice Hockey",New York Islanders vs. Boston Bruins
+http://192.168.2.139:8090/stream?uri=nhl/2026-12-26/nyi-bos
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/29c5d81a092e985dd6693b070dc777b5-thumbnail.jpg" group-title="Ice Hockey",New Jersey Devils vs. Buffalo Sabres
+http://192.168.2.139:8090/stream?uri=nhl/2026-12-26/nj-buf
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5b73497f45210a03be19160c04e05ddc-thumbnail.jpg" group-title="Ice Hockey",Toronto Maple Leafs vs. Montreal Canadiens
+http://192.168.2.139:8090/stream?uri=nhl/2026-12-26/tor-mtl
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b8947fa093df6c2e19dd72e6c73b8e70-thumbnail.jpg" group-title="Ice Hockey",Pittsburgh Penguins vs. Carolina Hurricanes
+http://192.168.2.139:8090/stream?uri=nhl/2026-12-26/pit-car
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/e62a3983b1c2393003bf31002fe4d597-thumbnail.jpg" group-title="Ice Hockey",Detroit Red Wings vs. Nashville Predators
+http://192.168.2.139:8090/stream?uri=nhl/2026-12-26/det-nsh
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/1bcfc515c8bd82aea4d5415c1806f282-thumbnail.jpg" group-title="Ice Hockey",Winnipeg Jets vs. Minnesota Wild
+http://192.168.2.139:8090/stream?uri=nhl/2026-12-26/wpg-min
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/0f02815d5ae5a38b25205ed59ceef75a-thumbnail.jpg" group-title="Ice Hockey",Columbus Blue Jackets vs. Washington Capitals
+http://192.168.2.139:8090/stream?uri=nhl/2026-12-26/cbj-wsh
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ad70c41e79c3dcf963dea22ffc3289e3-thumbnail.jpg" group-title="Ice Hockey",Vancouver Canucks vs. Calgary Flames
+http://192.168.2.139:8090/stream?uri=nhl/2026-12-26/van-cgy
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/d80fe457b185a66daefb326a295f5186-thumbnail.jpg" group-title="Ice Hockey",Utah Mammoth vs. Los Angeles Kings
+http://192.168.2.139:8090/stream?uri=nhl/2026-12-26/uta-la
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/0a126e2da9d61de3f5482e23d2cd8eb3-thumbnail.jpg" group-title="Ice Hockey",Vegas Golden Knights vs. San Jose Sharks
+http://192.168.2.139:8090/stream?uri=nhl/2026-12-26/vgk-sj
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b34215465588fabefc5ed64051b4f8fc-thumbnail.jpg" group-title="Miscellaneous",Kill Tony LIVE New Year's Eve 2026
 http://192.168.2.139:8090/stream?uri=kill-tony-live-new-years-eve-2026-33049
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5ec4933f4ae6363e151dfe5c75ad24e3-thumbnail.jpg" group-title="Rugby",Fox League
 http://192.168.2.139:8090/stream?uri=247-fox-league
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/cdab425a6142f35617238cfe7a753d18-thumbnail.jpg" group-title="Tennis",Tennis Channel
 http://192.168.2.139:8090/stream?uri=tennis-channel
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ec7810b68fc39115ce3510bcf9687a63-thumbnail.jpg" group-title="Wrestling",WWE Friday Night Smackdown
-http://192.168.2.139:8090/stream?uri=wwe/2026-12-25
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/6e29b1bb679dd5133c85bbaadc2c4b13-thumbnail.jpg" group-title="Wrestling",AEW Saturday Night Collision
 http://192.168.2.139:8090/stream?uri=aew/2026-12-26
 #EXTINF:-1 tvg-logo="https://thumbs.poocloud.in/southpark/preview.jpg" group-title="24/7 Streams",24/7 South Park
